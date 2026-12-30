@@ -1,0 +1,9 @@
+[
+  {"id": "physical", "title": "Physical task", "value_kind": "boolean", "definition": "Execution inherently involves bodily movement, manual manipulation, or physical exertion; typing alone does not qualify."},
+  {"id": "remote_feasible", "title": "Can be done remotely", "value_kind": "boolean", "definition": "Can be performed away from the worksite using ordinary digital communication, given access to required information. Specify technology, country and work context in the annotation."},
+  {"id": "social_interaction", "title": "Requires social interaction", "value_kind": "boolean", "definition": "Successful execution requires reciprocal communication with other people, in person or remotely."},
+  {"id": "analytical", "title": "Analytical task", "value_kind": "boolean", "definition": "Requires interpreting information, reasoning, evaluation, diagnosis, calculation, or problem solving."},
+  {"id": "routine_intensity", "title": "Routine intensity", "value_kind": "score", "minimum": 0, "maximum": 1, "definition": "Degree to which execution follows stable, explicit and repeatable procedures: 0 highly variable; 1 fully procedural. This is an intensity score, not a probability."},
+  {"id": "automation_probability", "title": "Automation probability", "value_kind": "probability", "minimum": 0, "maximum": 1, "definition": "Estimated probability that the specified task can be fully automated under a stated technology, horizon and deployment context. Requires scenario context; distinct from confidence in an annotation."},
+  {"id": "automatable_share", "title": "Automatable task share", "value_kind": "score", "minimum": 0, "maximum": 1, "definition": "Estimated fraction of this task's effort replaceable under specified technology, horizon and deployment assumptions. Not a probability of job loss."}
+]

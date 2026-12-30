@@ -1,0 +1,10 @@
+{
+  "id": "question:physical:v1",
+  "version": "1",
+  "property_key": "physical",
+  "target_type": "task",
+  "question": "Does execution of this task inherently require physical action, manual manipulation, or bodily exertion?",
+  "answer_schema": {"type": "boolean"},
+  "instructions": "Typing alone does not qualify. Base the answer on the task statement. Return null if it depends on an unspecified setting or differs between associated jobs.",
+  "context": {}
+}

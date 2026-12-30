@@ -1,0 +1,5 @@
+{
+  "name": "Illustrative 50% removal of financial-administration task effort",
+  "assumptions": "Sensitivity exercise, not an empirical prediction. Match the local draft financial skill and assume half the effort of each matched task is removed. Uses lexical skill proposals only when --include-proposed-skills is set.",
+  "removed_fraction_by_target": {"skill:local:financial": 0.5}
+}

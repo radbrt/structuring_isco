@@ -1,0 +1,22 @@
+[
+  {"id":"planning", "title":"Planning and coordination", "patterns":["\\bplanning\\b", "\\bcoordinating\\b"]},
+  {"id":"management", "title":"Management and supervision", "patterns":["\\bsupervising\\b", "\\bmanaging\\b", "\\bdirecting\\b"]},
+  {"id":"policy", "title":"Policy development", "patterns":["\\bformulating.{0,50}polic", "\\badvising.{0,50}polic"]},
+  {"id":"financial", "title":"Financial administration", "patterns":["\\bbudgets?\\b", "\\baccounting\\b", "\\bfinancial\\b"]},
+  {"id":"research", "title":"Research", "patterns":["\\bresearch\\b", "\\bexperiments?\\b"]},
+  {"id":"analysis", "title":"Analysis and evaluation", "patterns":["\\banalys(?:ing|is)\\b", "\\banalyzing\\b", "\\bevaluating\\b", "\\bcalculating\\b"]},
+  {"id":"communication", "title":"Communication", "patterns":["\\bcommunicating\\b", "\\bpresentations?\\b", "\\bexplaining\\b"]},
+  {"id":"negotiation", "title":"Negotiation", "patterns":["\\bnegotiating\\b"]},
+  {"id":"teaching", "title":"Teaching and training", "patterns":["\\bteaching\\b", "\\binstructing\\b", "\\btraining\\b"]},
+  {"id":"care", "title":"Care provision", "patterns":["\\bproviding.{0,30}care\\b", "\\bnursing\\b", "\\bassisting.{0,30}patients\\b"]},
+  {"id":"sales", "title":"Selling", "patterns":["\\bselling\\b", "\\bsales\\b"]},
+  {"id":"recordkeeping", "title":"Record keeping", "patterns":["\\brecording\\b", "\\bmaintaining.{0,30}records\\b"]},
+  {"id":"design", "title":"Design", "patterns":["\\bdesigning\\b"]},
+  {"id":"programming", "title":"Software development", "patterns":["\\bprogramming\\b", "\\bdeveloping.{0,30}software\\b"]},
+  {"id":"maintenance", "title":"Repair and maintenance", "patterns":["\\brepairing\\b", "\\bmaintenance\\b"]},
+  {"id":"equipment_operation", "title":"Equipment operation", "patterns":["\\boperating.{0,50}(?:machines?|equipment|plant)\\b"]},
+  {"id":"inspection", "title":"Inspection and testing", "patterns":["\\binspecting\\b", "\\btesting\\b"]},
+  {"id":"manual_handling", "title":"Manual handling", "patterns":["\\blifting\\b", "\\bcarrying\\b", "\\bloading\\b", "\\bunloading\\b"]},
+  {"id":"cleaning", "title":"Cleaning", "patterns":["\\bcleaning\\b", "\\bwashing\\b"]},
+  {"id":"transport", "title":"Vehicle operation", "patterns":["\\bdriving\\b", "\\bpiloting\\b"]}
+]

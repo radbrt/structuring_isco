@@ -1,0 +1,10 @@
+{
+  "id": "question:task_variability:v1",
+  "version": "1",
+  "property_key": "task_variability",
+  "target_type": "task_occurrence",
+  "question": "On a scale from 0 to 10, how much does execution of this task vary between cases in this job?",
+  "answer_schema": {"type": "score", "minimum": 0, "maximum": 10},
+  "instructions": "0 means a fixed repeatable procedure; 10 means highly variable work that requires adapting to each case. Return null when the statement and job description do not support an assessment.",
+  "context": {"scale": "ordinal research score, not a probability"}
+}

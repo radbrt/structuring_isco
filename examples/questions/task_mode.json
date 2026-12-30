@@ -1,0 +1,10 @@
+{
+  "id": "question:task_mode:v1",
+  "version": "1",
+  "property_key": "task_mode",
+  "target_type": "task",
+  "question": "What is the primary mode of activity in this task: physical action, processing information, interaction with people, or a combination?",
+  "answer_schema": {"type": "categorical", "categories": ["physical", "information", "social", "mixed"]},
+  "instructions": "Classify the activity itself, not the job title. Select mixed if no single mode dominates. Return null if the statement is insufficient. Use all supplied job contexts; if the answer depends on the job, abstain and use a separate task_occurrence question.",
+  "context": {}
+}

@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "run:example:illustrative-v1",
+    "method": "illustrative_example",
+    "created_at": "2026-10-07T00:00:00Z",
+    "annotator": "documentation-example-not-a-research-assessment",
+    "prompt_version": "illustrative-v1",
+    "notes": "Example syntax only; no model was called and no research review was performed."
+  },
+  "annotations": [
+    {
+      "target_id": "task:isco08:7212(a):11243167e23cceba",
+      "status": "proposed",
+      "method": "illustrative_example",
+      "evidence": [
+        "welding metal parts using gas flame, or an electric arc, thermite compound or other methods"
+      ],
+      "confidence": null,
+      "context": {},
+      "text_sha256": "11243167e23cceba5ead9b77a8b1f81d334ba3bf3fc46f88db9cf925993d2cfe",
+      "attribute_id": "attribute:physical",
+      "value_kind": "boolean",
+      "value": true
+    },
+    {
+      "target_id": "task:isco08:7212(a):11243167e23cceba",
+      "status": "proposed",
+      "method": "illustrative_example",
+      "evidence": [],
+      "confidence": null,
+      "context": {},
+      "text_sha256": "11243167e23cceba5ead9b77a8b1f81d334ba3bf3fc46f88db9cf925993d2cfe",
+      "attribute_id": "attribute:remote_feasible",
+      "value_kind": "boolean",
+      "value": null
+    },
+    {
+      "target_id": "task:isco08:7212(a):11243167e23cceba",
+      "status": "proposed",
+      "method": "illustrative_example",
+      "evidence": [],
+      "confidence": null,
+      "context": {
+        "technology": "hypothetical robotic welding system",
+        "horizon": "2030 sensitivity exercise",
+        "deployment": "illustrative workshop setting, no empirical assessment"
+      },
+      "text_sha256": "11243167e23cceba5ead9b77a8b1f81d334ba3bf3fc46f88db9cf925993d2cfe",
+      "attribute_id": "attribute:automatable_share",
+      "value_kind": "score",
+      "value": 0.5
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "question:job_task_diversity:v1",
+  "version": "1",
+  "property_key": "task_diversity",
+  "target_type": "job",
+  "question": "How many distinct shared task nodes are linked to this job in the current graph?",
+  "answer_schema": {"type": "integer", "minimum": 0},
+  "instructions": "Count distinct task_id values from the supplied task list. Zero means no linked task statements in this dataset.",
+  "context": {"measurement": "represented task diversity, not all work performed"}
+}

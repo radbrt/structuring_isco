@@ -1,2 +1,14 @@
 .ipynb_checkpoints/*
 .DS_Store
+__pycache__/
+*.pyc
+data/graph/*.sqlite
+data/graph/*.csv
+data/graph/annotation_queue.jsonl
+data/exploratory/
+data/graph-v2/*.sqlite
+data/graph-v2/*.csv
+data/graph-v2/annotation_queue.jsonl
+data/queues/
+data/ads/
+.env
